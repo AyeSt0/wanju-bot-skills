@@ -1,21 +1,26 @@
-# WanJu Bot Skills
+# 玩剧助理官方技能库
 
-MIT-licensed, text-only Agent Skills for WanJu Bot.
+面向「玩剧助理」的 MIT 开源纯文本 Agent 技能仓库。
 
-## Short drama and comic-drama creation
+## 短剧与漫剧创作技能
 
-- Skill: [`skills/wanju-drama-skill/SKILL.md`](skills/wanju-drama-skill/SKILL.md)
-- Content version: `0.1.0`
-- License: MIT; see [`LICENSE`](LICENSE).
+- 技能文件：[`skills/wanju-drama-skill/SKILL.md`](skills/wanju-drama-skill/SKILL.md)
+- 内容版本：`0.1.0`
+- 开源协议：MIT，详见 [`LICENSE`](LICENSE)
 
-Import this folder in WanJu Bot's Skills panel. Replace `<commit>` with the full 40-character commit SHA containing the version to import:
+### 导入方式
+
+1. **本地目录导入（推荐）**：下载本仓库或复制 `skills/wanju-drama-skill` 目录至本地，在「玩剧助理 → 技能」面板中选择本地目录导入。
+2. **固定版本在线导入（公开技能仓）**：在「玩剧助理 → 技能」面板中粘贴以下路径，并将 `<commit>` 替换为完整的 40 位提交哈希（SHA），以确保可复现：
 
 ```text
 https://github.com/AyeSt0/wanju-bot-skills/tree/<commit>/skills/wanju-drama-skill
 ```
 
-Use a commit SHA instead of a branch name for a reproducible import. Bot verifies the GitHub file tree and stores a local copy; imported skills are disabled until reviewed and enabled by the user.
+建议使用固定提交哈希而非分支名导入。玩剧助理会校验目录结构并在本地保存只读副本；导入后的技能默认处于关闭状态，需由用户审阅并手动启用。
 
-This is an ordinary Agent Skill, not a Skill Burger workflow. It contains no executable scripts or binaries and does not add media-generation, editing, or file tools. Bot does not automatically update imported skills or replace an existing skill with the same name. To update or roll back, remove the installed skill and import the desired commit.
+### 使用说明
 
-Save creative work in a separate project directory, not in the skill installation folder.
+- 本技能为纯文本写作与制片流程指引，不包含任何可执行脚本或二进制文件，也不会为玩剧助理新增媒体生成、剪辑或文件工具。
+- 玩剧助理不会自动更新已导入的技能，也不会覆盖已有同名技能；如需升级或回滚，请先移除已安装版本，再重新导入目标版本。
+- 创作过程中的剧本、分镜与素材请保存在独立的项目目录中，不要写入技能安装目录。

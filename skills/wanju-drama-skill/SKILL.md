@@ -1,14 +1,14 @@
 ---
 name: wanju-drama-skill
-description: "帮助把短剧或漫剧创意推进为分集剧本、分场分镜、可核验的媒体素材与交付清单；按 Bot 当前实际可用的工具推进，不把文字或素材冒称为成片。"
-compatibility: "Requires a WanJu Bot build that supports GitHub Agent Skill folder import. Media generation, editing, and persistent project files require the corresponding tools to be available and authorized."
+description: "帮助把短剧或漫剧创意推进为分集剧本、分场分镜、可核验的媒体素材与交付清单；按玩剧助理当前实际可用的工具推进，不把文字或素材冒称为成片。"
+compatibility: "适用于支持技能目录导入的玩剧助理版本。媒体生成、剪辑与持久化项目文件需依赖当前环境已启用并经用户授权的对应工具。"
 license: MIT
 tags: drama, screenwriting, storyboard, animation
 ---
 
-# 玩剧Bot短剧与漫剧创作
+# 玩剧助理短剧与漫剧创作
 
-本技能版本：0.1.0。它是给 Agent 阅读的文字流程，不是可执行工作流，也不会给 Bot 增加媒体工具。
+本技能版本：0.1.0。它是给 Agent 阅读的文字流程，不是可执行工作流，也不会给玩剧助理增加媒体工具。
 
 ## 工作原则
 
@@ -66,7 +66,7 @@ tags: drama, screenwriting, storyboard, animation
 
 ### 6. 组装、质检与交付
 
-只有在可用的剪辑/渲染工具实际完成组装和导出后，才把作品标记为成片。WanJu Cut、Director 与 Bot 之间没有本技能可调用的自动项目互通；若没有可用的组装工具，整理给剪辑工具的素材目录、镜号、顺序、对白/声音和建议时长，明确这只是交接稿。
+只有在可用的剪辑/渲染工具实际完成组装和导出后，才把作品标记为成片。玩剧剪辑、玩剧导演与玩剧助理之间没有本技能可调用的自动项目互通；若没有可用的组装工具，整理给剪辑工具的素材目录、镜号、顺序、对白/声音和建议时长，明确这只是交接稿。
 
 检查：
 
